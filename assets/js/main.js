@@ -154,7 +154,8 @@
             if ($(this).is(":checked")) {
                 $("#trail").css("display", "block", "important");
             } else {
-                $("#trail").css("display", "none", "important");
+              $("#trail").css("display", "block", "important");
+                // $("#trail").css("display", "none", "important");
             }
         });
         
