@@ -4709,29 +4709,47 @@ button.animate-btn::after,
   background: linear-gradient(180deg, #EA2B16 0%, #FF3B26 100%);
   box-shadow: 0px 3.44px 5.57px 0px rgba(0, 0, 0, 0.0862745098), 0px 22.91px 37.08px 0px rgba(255, 59, 0, 0.1647058824), 0px 76px 123px 0px rgba(255, 59, 0, 0.0509803922), 0px 5.05px 8.18px 0px rgba(255, 59, 0, 0.1019607843), 0px 16.98px 27.47px 0px rgba(255, 59, 0, 0.0470588235), 0px 56px 83px 0px rgba(255, 59, 0, 0.2509803922), 0px 14px 34px 0px rgba(255, 59, 0, 0.2509803922), 0px 1px 2px 0px rgba(255, 59, 0, 0.4);
 }
+
 .section-hero .content-wrap .title-icon .title-icon-wrap {
   position: absolute;
   top: 0;
   left: 0;
   width: 255px;
   height: 177px;
-  overflow: hidden;
+  overflow: visible;
 }
+
+.section-hero .content-wrap .title-icon .title-icon-wrap img {
+  max-width: none;
+  height: auto;
+}
+
+/* n8n: atas tengah, menonjol ke atas pill (kotak ±68px) */
 .section-hero .content-wrap .title-icon .img-1 {
   position: absolute;
-  left: 49px;
-  top: 0;
+  width: 130px;
+  left: 34px;
+  top: -41px;
 }
+
+/* Next.js: kanan, menimpa ujung kanan pill (kotak ±67px) */
 .section-hero .content-wrap .title-icon .img-2 {
   position: absolute;
-  left: 136px;
-  top: 28px;
+  width: 120px;
+  left: 139px;
+  top: 18px;
 }
+
+/* Python: bawah kiri-tengah, menggantung di bawah pill (kotak ±76px) */
 .section-hero .content-wrap .title-icon .img-3 {
   position: absolute;
-  left: 66px;
-  top: 83px;
+  width: 90px;
+  left: 67px;
+  top: 79px;
+  transform: rotate(12deg);
+  transform-origin: center;
 }
+
 .section-hero .content-wrap .text {
   margin-bottom: 24px;
 }
